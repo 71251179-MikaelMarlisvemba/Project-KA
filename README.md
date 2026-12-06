@@ -101,7 +101,7 @@ Kamus lengkap ada di notebook (`FITUR_KEYWORDS`, `KAMUS_SLANG`, `FRASA_IRONI`, d
 | 2 | `BBM >= 1` | komentar = relevan |
 | 3-4 | `Ekonomi >= 1` / `Ekonomi < 1` | topik ekonomi = ada / tidak ada |
 | 5-7 | `Penanda_kecemasan >= 2` / `== 1` / `== 0` | penanda awal = kuat / ringan / tidak ada |
-| 8A | Ada ironi eksplisit | sarkasme = ya |
+| 8A (tambahan) | Ada ironi eksplisit | sarkasme = ya |
 | 8B | `Pujian >= 1` dan `Keluhan >= 1` tanpa konjungsi berimbang | sarkasme = ya |
 | 9-10 | Selain itu | sarkasme = tidak |
 | 11 | sarkasme = tidak | penanda = penanda awal |
@@ -111,9 +111,9 @@ Kamus lengkap ada di notebook (`FITUR_KEYWORDS`, `KAMUS_SLANG`, `FRASA_IRONI`, d
 | 16 | penanda kuat + ekonomi tidak ada | skor = **0.40** |
 | 17 | penanda ringan + ekonomi ada | skor = **0.45** |
 | 18 | penanda ringan + ekonomi tidak ada | skor = **0.20** |
-| 18B | tanpa penanda + ekonomi ada + pujian murni | skor = **0.03** |
+| 18B (tambahan) | tanpa penanda + ekonomi ada + pujian murni | skor = **0.03** |
 | 19A | tanpa penanda + ekonomi ada | skor = **0.15** |
-| 19B | tanpa penanda + negasi pujian | skor = **0.15** |
+| 19B (tambahan) | tanpa penanda + negasi pujian | skor = **0.15** |
 | 20 | tanpa penanda + tanpa ekonomi | skor = **0.03** |
 | 21, 25 | `skor < 0.06` | **ketidakpuasan rendah** |
 | 22, 26 | `0.06 <= skor <= 0.30` | **ketidakpuasan sedang** |
