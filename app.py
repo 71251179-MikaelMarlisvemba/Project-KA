@@ -22,7 +22,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 
 def cari_folder_model(root: Path) -> Path | None:
-    prioritas = root / "model_export_bbm_v3_2"
+    prioritas = root / "model_export_bbm"
     if (prioritas / "predictor.py").exists() and (prioritas / "metadata_model.json").exists():
         return prioritas
     if (root / "predictor.py").exists() and (root / "metadata_model.json").exists():
@@ -42,9 +42,9 @@ if MODEL_DIR is None:
 @st.cache_resource(show_spinner="Memuat model AI & sistem aturan...")
 def muat_predictor(model_path: str):
     pred_file = Path(model_path) / "predictor.py"
-    spec = importlib.util.spec_from_file_location("predictor_bbm_v3_2", str(pred_file))
+    spec = importlib.util.spec_from_file_location("predictor_bbm", str(pred_file))
     modul = importlib.util.module_from_spec(spec)
-    sys.modules["predictor_bbm_v3_2"] = modul
+    sys.modules["predictor_bbm"] = modul
     spec.loader.exec_module(modul)
     return modul.BBMHybridPredictor(model_path)
 
