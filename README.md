@@ -208,27 +208,6 @@ Pelatihan dilakukan di **Google Colab** dengan GPU agar cepat.
 > Jika label latih diselaraskan ke aturan KB, angka "Akurasi Knowledge Base" di notebook akan 100% dan tidak bermakna. Gunakan uji skenario 405 baris untuk menilai kinerja sebenarnya.
 
 ## Mengunduh dan memasang model
-
-> [!WARNING]
-> **Ukuran paket model besar (sekitar 400-450 MB, perkiraan).** Unduh memakai koneksi yang stabil dan pastikan ruang disk cukup sebelum mengekstrak.
-
-### Opsi A: Unduh model yang sudah jadi
-
-```
-TAUTAN MODEL: <ISI DENGAN TAUTAN GITHUB RELEASES / GOOGLE DRIVE / HUGGING FACE>
-```
-
-Karena batas 100 MB per berkas di GitHub, simpan model di salah satu tempat berikut lalu tempel tautannya di atas:
-
-| Tempat | Batas | Catatan |
-|---|---|---|
-| GitHub Releases | 2 GB per berkas | Paling mudah, tautan unduhan langsung |
-| Hugging Face Hub | Besar | Cocok untuk model ML |
-| Google Drive | Sesuai kuota akun | Atur akses ke "Siapa saja yang memiliki tautan" |
-| Git LFS | Kuota gratis sekitar 1 GB | Kuota bandwidth cepat habis jika sering diunduh |
-
-### Opsi B: Latih sendiri
-
 Ikuti [Cara melatih model](#cara-melatih-model), lalu gunakan zip yang dihasilkan.
 
 ### Pemasangan
