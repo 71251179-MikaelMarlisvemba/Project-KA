@@ -151,9 +151,6 @@ Urutan aturan bersifat tetap di dalam fungsi `evaluasi_knowledge_base` (rangkaia
 git clone <URL-REPOSITORI-ANDA>
 cd <NAMA-REPOSITORI>
 
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-
 pip install -r requirements.txt
 streamlit run app.py
 ```
