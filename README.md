@@ -127,7 +127,7 @@ Kamus lengkap ada di notebook (`FITUR_KEYWORDS`, `KAMUS_SLANG`, `FRASA_IRONI`, d
 Penalaran dimulai dari fakta yang sudah diekstrak, lalu menurunkan fakta baru secara berantai sampai kesimpulan:
 
 ```
-fakta awal → relevansi → topik ekonomi → penanda awal → sarkasme → penanda akhir → skor → kategori
+fakta awal → aturan relevansi → penanda → sarkasme → skor → kategori → hasil
 ```
 
 Urutan aturan bersifat tetap di dalam fungsi `evaluasi_knowledge_base` (rangkaian `if/elif`), sehingga setiap aturan aktif paling banyak satu kali dan tidak ada siklus ulang. Aturan yang aktif dicatat di `jejak aturan` untuk keperluan audit.
