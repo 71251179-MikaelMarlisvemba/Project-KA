@@ -18,8 +18,7 @@ Aplikasi berbasis **Streamlit** yang membaca komentar media sosial tentang kenai
 6. [Cara menggunakan aplikasi](#cara-menggunakan-aplikasi)
 7. [Cara melatih model](#cara-melatih-model)
 8. [Mengunduh dan memasang model](#mengunduh-dan-memasang-model)
-9. [Hasil pengujian](#hasil-pengujian)
-10. [Keterbatasan](#keterbatasan)
+9. [Keterbatasan](#keterbatasan)
 
 ---
 
