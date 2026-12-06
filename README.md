@@ -88,9 +88,9 @@ Basis pengetahuan terdiri dari **fakta** (hasil ekstraksi fitur dari teks) dan *
 | `Ekonomi` | Jumlah kata topik ekonomi | harga, gaji, ongkos, biaya, pajak |
 | `Pujian` | Jumlah kata bernada positif | mantap, hebat, syukur, turun |
 | `Keluhan` | Jumlah kata bernada keluhan | naik, antre, mahal |
-| `ironi_eksplisit` | Frasa/hiperbola ironi | "naik saja terus", "sujud syukur", kata kapital positif |
-| `kontras_berimbang` | Konjungsi pembanding | meskipun, walaupun |
-| `negasi_pujian` | Pujian yang dinegasikan | "tidak bagus" |
+| `ironi_eksplisit (tambahan)` | Frasa/hiperbola ironi | "naik saja terus", "sujud syukur", kata kapital positif |
+| `kontras_berimbang (tambahan)` | Konjungsi pembanding | meskipun, walaupun |
+| `negasi_pujian (tambahan)` | Pujian yang dinegasikan | "tidak bagus" |
 
 Kamus lengkap ada di notebook (`FITUR_KEYWORDS`, `KAMUS_SLANG`, `FRASA_IRONI`, dan lainnya) dan ikut diekspor sebagai `kamus_domain.json`.
 
@@ -249,25 +249,6 @@ Ikuti [Cara melatih model](#cara-melatih-model), lalu gunakan zip yang dihasilka
 
 2. Letakkan folder hasil ekstraksi di lokasi yang dibaca `app.py`. Cek konstanta jalur model di bagian atas `app.py` dan sesuaikan nama folder jika berbeda.
 3. Jalankan `streamlit run app.py`. Panel samping akan menampilkan versi, akurasi AI, akurasi KB, dan perangkat yang aktif.
-
-## Hasil pengujian
-
-Uji skenario 405 baris (45 komentar per skenario) pada model versi 3.3:
-
-| Skenario | Akurasi AI |
-|---|---|
-| 1.2.1 Tidak relevan | 97,8% |
-| 1.2.2 BBM tanpa kecemasan & ekonomi | 46,7% |
-| 1.2.3 BBM tanpa kecemasan + ekonomi | 62,2% |
-| 1.2.4 Kecemasan kuat (>= 2 penanda) | 100% |
-| 1.2.5 Sarkasme (pujian + keluhan) | 100% |
-| 1.2.6 Sarkasme tanpa keluhan eksplisit | 88,9% |
-| 1.2.7 Pujian tulus | 75,6% |
-| 1.2.8 Kata tidak baku & singkatan | 57,8% |
-| 1.2.9 Filter privasi (PII) | 64,4% |
-| **Total** | **77,0% (312/405)** |
-
-Akurasi sistem aturan (KB) pada data yang sama adalah 77,5% (314/405). Pada uji cepat 9 kalimat bawaan, AI benar 8 dari 9.
 
 ## Keterbatasan
 
